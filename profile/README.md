@@ -1,5 +1,5 @@
 <p align="center">
-	<img src="https://avatars.githubusercontent.com/u/184973784" alt="Evermind Logo" style="width: 100px;vertical-align: middle;">
+	<img src="evermind.svg" alt="The Evermind Simbelmynë flower" width="100" height="100">
 </p>
 <h1 align="center">Evermind</h1>
 
